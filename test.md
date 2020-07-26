@@ -1,4 +1,4 @@
-[[test/hackerNews.jpeg]]
+[[/test/hackerNews.jpeg]]
 
 
 
